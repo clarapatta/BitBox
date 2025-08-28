@@ -1,3 +1,5 @@
+// Arquivo: app/(tabs)/_layout.tsx
+
 import { Tabs } from 'expo-router';
 import React from 'react';
 import { Platform } from 'react-native';
@@ -40,6 +42,16 @@ export default function TabLayout() {
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
         }}
       />
+
+      {/* --- ADICIONE ESTA NOVA SEÇÃO ABAIXO --- */}
+      <Tabs.Screen
+        name="localizacao" // Corresponde ao arquivo localizacao.tsx
+        options={{
+          title: 'GPS', // O texto que vai aparecer na aba
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="location.fill" color={color} />,
+        }}
+      />
+      
     </Tabs>
   );
 }
