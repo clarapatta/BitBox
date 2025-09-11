@@ -186,8 +186,13 @@ export default function Localizacao() {
 
 // --- FOLHA DE ESTILOS ---
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: '#14213D' },
-  safeArea: { flex: 1, },
+  container: { 
+    flex: 1, 
+    backgroundColor: '#14213D', 
+    marginTop: 35, 
+  },
+  safeArea: { 
+    flex: 1, },
   loadingContainer: { flex: 1, backgroundColor: '#14213D', justifyContent: 'center', alignItems: 'center' },
   circle: { position: 'absolute', borderRadius: 150 },
   circle1: { width: 300, height: 300, backgroundColor: 'rgba(252, 163, 17, 0.3)', top: -100, left: -100 },

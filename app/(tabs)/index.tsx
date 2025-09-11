@@ -17,10 +17,26 @@ const tools = [
   },
   {
     id: '2',
-    title: 'Acelerômetro',
+    title: 'Nível',
     description: 'Motion Sensor',
-    icon: 'accelerometer',
-    screen: '/acelerometro',
+    icon: 'spirit-level',
+    screen: '/nivel',
+    color: '#FCA311', // Cor de destaque
+  },
+  {
+    id: '3',
+    title: 'Lupa',
+    description: 'Photo & Zoom',
+    icon: 'camera',
+    screen: '/camera',
+    color: '#FCA311', // Cor de destaque
+  },
+    {
+    id: '4',
+    title: 'Bluetooth',
+    description: 'Wireless Technology',
+    icon: 'bluetooth',
+    screen: '/bluetooth',
     color: '#FCA311', // Cor de destaque
   },
 ];
@@ -155,6 +171,7 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: '#14213D', // Cor de fundo principal
+    marginTop: Platform.OS === 'android' ? StatusBar.currentHeight : 0,
   },
   // Formas de fundo para o efeito de "vidro"
   circle: {
